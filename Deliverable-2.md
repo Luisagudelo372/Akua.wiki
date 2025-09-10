@@ -9,7 +9,7 @@
 
 # Data Model
 
-![Data Model](https://github.com/DorianAlejandroGuisaoO/Taller1_P1/blob/f2a7cb87d535235bc2df1dc740c6929409c26184/Diagrama%20Datos%20Akua.png)
+![Data Model](https://github.com/DorianAlejandroGuisaoO/Taller1_P1/blob/4c65852e362b3f88fd891d02d98b61a769e1236b/Diagrama%20Datos%20Akua%20Final1111.drawio.png)
 ---
 
 # Mockups
