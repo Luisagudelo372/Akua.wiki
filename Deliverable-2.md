@@ -115,7 +115,7 @@ Reviews → Reviews Service.
 
 Database → Central PostgreSQL component storing all entities.
 
-##### **Consistency with Requirements**
+### **Consistency with Requirements**
 
 Functional Requirements (FN01–FN20) covered by services.
 
