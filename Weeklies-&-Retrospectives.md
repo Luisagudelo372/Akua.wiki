@@ -225,11 +225,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1. I Assigned myself some of the requirements to implement 
 
-2.
+2. Develop my assigned requirements
 
-3.
+3. None at the moment
 
 * Ginna Alejandra Valencia Macuace
 
@@ -268,11 +268,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1. Continued to work on the requirements
 
-2.
+2. Read the second deliverable to get a wider scope on this weeks tasks
 
-3.
+3. Trouble Developing the first mockups for the final look on our product
 
 * Ginna Alejandra Valencia Macuace
 
@@ -311,11 +311,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1. Started Working on the Component Diagram
 
-2.
+2. Start Planning the essential visual components for the final look
 
-3.
+3. Not this week
 
 * Ginna Alejandra Valencia Macuace
 
@@ -354,11 +354,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1. Finished the Component Diagram
 
-2.
+2. Get my Hands on the mockups
 
-3.
+3. Reflecting the mockups into code that I can implement
 
 * Ginna Alejandra Valencia Macuace
 
@@ -379,10 +379,13 @@ First, define which questions we are going to answer in each weeklie:
 ### Retrospective
 
 1. What should we keep doing?
+- We should keep dividing the workload according to our specific individual skills
 
 2. What should we start doing?
-
+- Be more thorough with our weeklies, doing a better job planning and assigning the tasks for the week
+ 
 3. What should we avoid doing?
+- Not Communicating as a team to ensure we do the best job possible 
 
 ---
 
