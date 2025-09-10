@@ -1,5 +1,83 @@
 # Deployment Diagram
-![Image](https://github.com/user-attachments/assets/48005fe8-ade7-4b45-92c6-e0d73d5dd9f7)
+![Image](https://github.com/user-attachments/assets/f196171a-6d8b-4e31-a852-392f185b5a83)
+---
+title: "Deployment Diagram Summary"
+author: "Your Name"
+date: "`r Sys.Date()`"
+output: 
+  html_document:
+    toc: true
+    toc_float: true
+    theme: bootstrap
+    highlight: tango
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Deployment Diagram Summary
+
+## Overview
+This deployment diagram illustrates the architecture of the Akua Django web application, showing the distribution of components across different devices and execution environments.
+
+## Client Devices
+The system supports multiple client devices that access the application through web browsers:
+
+### PC Client Device
+- **Execution Environment**: Windows, MacOS
+- **Component**: Web Browser
+- **Connection**: HTTP communication with the GCP server
+
+### Mobile Client Device
+- **Execution Environment**: Android, iOS
+- **Component**: Web Browser
+- **Connection**: HTTP communication with the GCP server
+
+## Server Infrastructure
+
+### GCP Server (Main Application Server)
+The core application runs on a Google Cloud Platform server with the following configuration:
+
+#### Execution Environment
+- **Operating System**: Windows
+- **Runtime Components**:
+  - **Language**: Python
+  - **Package Manager**: pip
+  - **Version Control System**: git
+
+#### Project Structure
+The **Akua Django Project** contains:
+
+##### Dependencies Management
+- **requirements.txt**: Configuration file that specifies project dependencies and links to the installed components
+
+##### Application Layer
+- **Framework**: Django (web framework)
+- **Libraries**: Pillow (image processing library)
+
+##### Application Modules
+The system is organized into three main Django applications:
+- **trip**: Handles travel-related functionality
+- **users**: Manages user authentication and profiles  
+- **reviews**: Processes user reviews and ratings
+
+##### Data Layer
+- **Database**: PostgreSQL
+- **Tables**:
+  - **routes**: Stores travel route information
+  - **user**: Contains user account data
+  - **review**: Manages review and rating data
+
+## External Services
+
+### Bootstrap Server
+- **Purpose**: Provides CSS framework and UI components
+- **Connection**: HTTP communication with the GCP server
+
+### Gemini Server
+- **Purpose**: AI service integration (likely for enhanced features)
+- **Connection**: HTTP communication with the GCP server
 
 ---
 
