@@ -1,5 +1,5 @@
 # Deployment Diagram
-![Diagrama de despliegue](Deployment diagram.jpg)
+![Image](https://github.com/user-attachments/assets/48005fe8-ade7-4b45-92c6-e0d73d5dd9f7)
 
 ---
 
