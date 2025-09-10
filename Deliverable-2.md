@@ -21,6 +21,15 @@ Our system is built on a data model that organizes trips, routes, places, users,
 
 # Repository
 
+https://github.com/Luisagudelo372/Akua
+
 ---
 
 # Video
+
+---
+
+# Project Management
+
+- Backlog: https://github.com/Luisagudelo372/Akua/projects?query=is%3Aopen
+- Weeklies:  https://github.com/Luisagudelo372/Akua/wiki/Weeklies-&-Retrospectives#sprint-2
