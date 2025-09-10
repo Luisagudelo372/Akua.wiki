@@ -7,14 +7,25 @@
 
 ![Component Diagram](https://github.com/DorianAlejandroGuisaoO/Taller1_P1/blob/b81e8bc59ad0db36dd0d9d74382cefb2948f1d2b/Component%20Diagram.jpg)
 
-Akua – Component Diagram Summary
+### Component Diagram Summary
+
 1. Architectural Overview
 
 Akua is a web platform that provides personalized and optimized tourist experiences. Its architecture follows a layered design, ensuring separation of concerns and clear integration points:
 
 Presentation Layer: Web UI and REST API handle user interaction and API requests.
 
+Application Services: Core business logic modules (Akua is a web platform that provides personalized and optimized tourist experiences. Its architecture follows a layered design, ensuring separation of concerns and clear integration points:
+
+Presentation Layer: Web UI and REST API handle user interaction and API requests.
+
 Application Services: Core business logic modules (Authentication, Profile, Route Planner, Search, Reviews, Cost Estimator).
+
+Persistence Layer: Central PostgreSQL database storing users, routes, places, and reviews.
+
+Integration Adapters: Components that encapsulate external service communication (AI Orchestrator, Maps Adapter).
+
+External APIs: Third-party services providing AI recommendations and geolocation/routing.Authentication, Profile, Route Planner, Search, Reviews, Cost Estimator).
 
 Persistence Layer: Central PostgreSQL database storing users, routes, places, and reviews.
 
@@ -25,6 +36,7 @@ External APIs: Third-party services providing AI recommendations and geolocation
 This structure highlights integration aspects and ensures consistency with the data model (Users, Routes, Places, Reviews).
 
 2. Modules and Responsibilities
+
 Presentation Layer
 
 Web UI (<<UI>>)
