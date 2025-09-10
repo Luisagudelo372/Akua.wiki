@@ -217,11 +217,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. I Assigned myself some of the requirements to implement 
 
-2.
+2. Develop my assigned requirements
 
-3.
+3. No.
 
 * Julián Lara Aristizábal
 
@@ -260,11 +260,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. I developed some requirements with Dorian.
 
-2.
+2. I will finish my functional requirements.
 
-3.
+3. I had trouble managing django apps and had to create a central app.
 
 * Julián Lara Aristizábal
 
@@ -303,11 +303,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. I made the Model Diagram with Dorian.
 
-2.
+2. Finish the deployment diagram with Gina.
 
-3.
+3. No.
 
 * Julián Lara Aristizábal
 
@@ -346,11 +346,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. I finished the model diagram with Dorian and worked on the deployment diagram with Gina.
 
-2.
+2. I will help my colleagues with the requirements.
 
-3.
+3. No.
 
 * Julián Lara Aristizábal
 
