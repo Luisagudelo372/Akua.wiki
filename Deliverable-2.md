@@ -1,23 +1,6 @@
 # Deployment Diagram
 ![Image](https://github.com/user-attachments/assets/f196171a-6d8b-4e31-a852-392f185b5a83)
 ---
-title: "Deployment Diagram Summary"
-author: "Your Name"
-date: "`r Sys.Date()`"
-output: 
-  html_document:
-    toc: true
-    toc_float: true
-    theme: bootstrap
-    highlight: tango
----
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
-
-# Deployment Diagram Summary
-
 ## Overview
 This deployment diagram illustrates the architecture of the Akua Django web application, showing the distribution of components across different devices and execution environments.
 
