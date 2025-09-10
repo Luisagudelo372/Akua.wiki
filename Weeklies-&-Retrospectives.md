@@ -209,11 +209,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1.
+1. I assigned my requirements and began developing some of them.
 
-2.
+2. I’ll continue developing my requirements.
 
-3.
+3. No.
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -252,11 +252,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I developed some requirements with Luis.
 
-2.
+2. I’ll study the diagrams we should do for deliverable 2.
 
-3.
+3. Managing Django apps is difficult.
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -295,11 +295,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I made the Model Diagram with Luis.
 
-2.
+2. I’ll refine the Model Diagram.
 
-3.
+3. No. 
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -338,11 +338,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I finished the Model Diagram and worked on the mockups with Julian.
 
-2.
+2. I’ll finish the mockups and continue developing my requirements.
 
-3.
+3. No.
 
 * Luis Alfonso Agudelo Ramirez
 
