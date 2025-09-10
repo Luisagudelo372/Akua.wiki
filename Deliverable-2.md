@@ -5,6 +5,112 @@
 
 # Component Diagram
 
+![Component Diagram](https://github.com/DorianAlejandroGuisaoO/Taller1_P1/blob/b81e8bc59ad0db36dd0d9d74382cefb2948f1d2b/Component%20Diagram.jpg)
+
+Akua – Component Diagram Summary
+1. Architectural Overview
+
+Akua is a web platform that provides personalized and optimized tourist experiences. Its architecture follows a layered design, ensuring separation of concerns and clear integration points:
+
+Presentation Layer: Web UI and REST API handle user interaction and API requests.
+
+Application Services: Core business logic modules (Authentication, Profile, Route Planner, Search, Reviews, Cost Estimator).
+
+Persistence Layer: Central PostgreSQL database storing users, routes, places, and reviews.
+
+Integration Adapters: Components that encapsulate external service communication (AI Orchestrator, Maps Adapter).
+
+External APIs: Third-party services providing AI recommendations and geolocation/routing.
+
+This structure highlights integration aspects and ensures consistency with the data model (Users, Routes, Places, Reviews).
+
+2. Modules and Responsibilities
+Presentation Layer
+
+Web UI (<<UI>>)
+Provides the user-facing interface (browser-based). Collects input (location, dates, budget, preferences) and displays routes, maps, reviews, and cost estimates.
+Depends on: REST Services.
+
+REST API (<<framework>>)
+Django-based API gateway. Validates requests, manages sessions, and delegates calls to services.
+Provides: REST Services to Web UI.
+Depends on: Application Services.
+
+Application Services
+
+Authentication
+Manages user login, logout, registration, and session handling.
+Depends on: Persistence.
+
+Profile & Preferences
+Stores and manages user profiles, visited places, and travel preferences.
+Depends on: Persistence.
+
+Route Planner
+Generates and manages tourist routes. Balances time, distance, budget, and preferences.
+Depends on: Persistence, AI Suggestion, Maps Data.
+
+Search Service
+Retrieves and filters places (events, restaurants, hotels) by location, type, price, and ratings.
+Depends on: Persistence, Maps Data.
+
+Reviews Service
+Manages user reviews and ratings for places. Allows CRUD operations and aggregates scores.
+Depends on: Persistence.
+
+Cost Estimator
+Provides cost calculations for routes and activities based on stored data and AI predictions.
+Depends on: Persistence, AI Suggestion.
+
+Persistence Layer
+
+PostgreSQL DB (<<database>>)
+Stores and secures all entities: Users, Routes, Routes_Places (links), Places, Reviews.
+Provides: Persistence interface to services.
+Constraints: unique usernames, hashed passwords, max 10 routes per user, daily backups.
+
+Integration Adapters
+
+AI Orchestrator (<<adapter>>)
+Encapsulates communication with the AI Recommendation API. Formats requests, enforces limits, and normalizes outputs.
+Provides: AI Suggestion.
+Depends on: AI API.
+
+Maps Adapter (<<adapter>>)
+Encapsulates Google Maps services (geocoding, distances, routes, nearby places). Handles quotas, retries, and caching.
+Provides: Maps Data.
+Depends on: Google Maps API.
+
+External APIs
+
+AI API (<<external>>)
+Provides intelligent recommendations and cost estimation hints.
+Provides: AI Recommendation to AI Orchestrator.
+
+Google Maps API (<<external>>)
+Provides accurate maps, distances, and geolocation data.
+Provides: Maps Services to Maps Adapter.
+
+3. Alignment with ERD
+
+Users → Authentication, Profile & Preferences.
+
+Routes & Routes_Places → Route Planner.
+
+Places → Search Service & Cost Estimator.
+
+Reviews → Reviews Service.
+
+Database → Central PostgreSQL component storing all entities.
+
+4. Consistency with Requirements
+
+Functional Requirements (FN01–FN20) covered by services.
+
+Database Requirements (DB01–DB05) enforced by DB and Persistence.
+
+Usability (US01–US05) supported via Web UI + REST API integration with Maps.
+
 ---
 
 # Data Model
