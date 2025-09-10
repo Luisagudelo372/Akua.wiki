@@ -7,9 +7,9 @@
 
 ![Component Diagram](https://github.com/DorianAlejandroGuisaoO/Taller1_P1/blob/b81e8bc59ad0db36dd0d9d74382cefb2948f1d2b/Component%20Diagram.jpg)
 
-### Component Diagram Summary
+## Component Diagram Summary
 
-#### **Architectural Overview**
+### **Architectural Overview**
 
 Akua is a web platform that provides personalized and optimized tourist experiences. Its architecture follows a layered design, ensuring separation of concerns and clear integration points:
 
@@ -35,7 +35,7 @@ External APIs: Third-party services providing AI recommendations and geolocation
 
 This structure highlights integration aspects and ensures consistency with the data model (Users, Routes, Places, Reviews).
 
-##### **Modules and Responsibilities**
+### **Modules and Responsibilities**
 
 Presentation Layer
 
@@ -103,7 +103,7 @@ Google Maps API (<<external>>)
 Provides accurate maps, distances, and geolocation data.
 Provides: Maps Services to Maps Adapter.
 
-##### **Alignment with ERD**
+### **Alignment with ERD**
 
 Users → Authentication, Profile & Preferences.
 
