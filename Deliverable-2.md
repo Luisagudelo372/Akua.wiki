@@ -9,7 +9,7 @@
 
 ### Component Diagram Summary
 
-1. Architectural Overview
+#### **Architectural Overview**
 
 Akua is a web platform that provides personalized and optimized tourist experiences. Its architecture follows a layered design, ensuring separation of concerns and clear integration points:
 
@@ -35,7 +35,7 @@ External APIs: Third-party services providing AI recommendations and geolocation
 
 This structure highlights integration aspects and ensures consistency with the data model (Users, Routes, Places, Reviews).
 
-2. Modules and Responsibilities
+##### **Modules and Responsibilities**
 
 Presentation Layer
 
@@ -103,7 +103,7 @@ Google Maps API (<<external>>)
 Provides accurate maps, distances, and geolocation data.
 Provides: Maps Services to Maps Adapter.
 
-3. Alignment with ERD
+##### **Alignment with ERD**
 
 Users → Authentication, Profile & Preferences.
 
@@ -115,7 +115,7 @@ Reviews → Reviews Service.
 
 Database → Central PostgreSQL component storing all entities.
 
-4. Consistency with Requirements
+##### **Consistency with Requirements**
 
 Functional Requirements (FN01–FN20) covered by services.
 
