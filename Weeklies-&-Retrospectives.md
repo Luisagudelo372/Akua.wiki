@@ -40,11 +40,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I worked on the product vision board.
 
-2.
+2. I worked on the product vision board.
 
-3.
+3. No
 
 * Adyuer de Jesús Ojeda Baduel
 
@@ -83,11 +83,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I worked on the product vision board.
 
-2.
+2. I started with the app's structure in Python Django
 
-3.
+3. No
 
 * Adyuer de Jesús Ojeda Baduel
 
@@ -126,11 +126,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I started with the app's structure in Python Django
 
-2.
+2. I worked starting the coding with the base.html and home.html in Python Django.
 
-3.
+3. No
 
 * Adyuer de Jesús Ojeda Baduel
 
@@ -169,11 +169,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I worked starting the coding with the base.html and home.html in Python Django.
 
-2.
+2. I worked in the responsive design of base.html and home.html.
 
-3.
+3. No
 
 * Adyuer de Jesús Ojeda Baduel
 
@@ -233,11 +233,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I Assigned myself some of the requirements to implement
 
-2.
+2. I was learning about Python Django for making diferents apps
 
-3.
+3. No
 
 * Adyuer de Jesús Ojeda Baduel
 
@@ -276,11 +276,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I was still learning about managing apps y Python Django
 
-2.
+2. I started working on my requirements
 
-3.
+3. Managing apps y Python Django
 
 * Adyuer de Jesús Ojeda Baduel
 
@@ -319,11 +319,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I was learning about persistence in python django
 
-2.
+2. I was looking for color and fonts for te app
 
-3.
+3. No
 
 * Adyuer de Jesús Ojeda Baduel
 
@@ -362,11 +362,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I set fonts and colors for the frontend
 
-2.
+2. I was support muy teammates with the diagrams
 
-3.
+3. No
 
 * Adyuer de Jesús Ojeda Baduel
 
