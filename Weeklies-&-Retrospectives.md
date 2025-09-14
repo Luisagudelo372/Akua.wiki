@@ -46,14 +46,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3. No
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
-
 ---
 ### Weeklie 2
 
@@ -88,14 +80,6 @@ First, define which questions we are going to answer in each weeklie:
 2. I started with the app's structure in Python Django
 
 3. No
-
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 3
@@ -132,13 +116,7 @@ First, define which questions we are going to answer in each weeklie:
 
 3. No
 
-* Adyuer de Jesús Ojeda Baduel
 
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 4
@@ -175,13 +153,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3. No
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ### Retrospective
 
@@ -239,13 +210,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3. No
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 2
@@ -282,13 +246,7 @@ First, define which questions we are going to answer in each weeklie:
 
 3. Managing apps y Python Django
 
-* Adyuer de Jesús Ojeda Baduel
 
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 3
@@ -325,13 +283,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3. No
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 4
@@ -368,13 +319,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3. No
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ### Retrospective
 
@@ -425,13 +369,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 2
@@ -468,13 +405,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 3
@@ -511,13 +441,7 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
 
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 4
@@ -554,13 +478,7 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
 
-1. 
-
-2.
-
-3.
 
 ### Retrospective
 
@@ -608,13 +526,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 2
@@ -651,13 +562,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 3
@@ -694,13 +598,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ---
 ### Weeklie 4
@@ -737,13 +634,6 @@ First, define which questions we are going to answer in each weeklie:
 
 3.
 
-* Adyuer de Jesús Ojeda Baduel
-
-1. 
-
-2.
-
-3.
 
 ### Retrospective
 
