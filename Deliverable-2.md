@@ -66,8 +66,7 @@ The system is organized into three main Django applications:
 
 # Component Diagram
 
-![Component Diagram](https://github.com/DorianAlejandroGuisaoO/Taller1_P1/blob/b81e8bc59ad0db36dd0d9d74382cefb2948f1d2b/Component%20Diagram.jpg)
-
+<img width="782" height="681" alt="IMG_2408" src="https://github.com/user-attachments/assets/2f016323-2409-49e2-b7d3-eb5f74947f6f" />
 ## Component Diagram Summary
 
 ### **Architectural Overview**
