@@ -69,119 +69,92 @@ The system is organized into three main Django applications:
 <img width="782" height="681" alt="IMG_2408" src="https://github.com/user-attachments/assets/2f016323-2409-49e2-b7d3-eb5f74947f6f" />
 ## Component Diagram Summary
 
-### **Architectural Overview**
+## 1. Architectural Overview
+The Akua platform is organized into **modular Django apps**, each encapsulating specific responsibilities and functional requirements (FN/US). These apps interact with a central **PostgreSQL database** for persistence and integrate with external services (AI API and Google Maps API) via adapters.  
 
-Akua is a web platform that provides personalized and optimized tourist experiences. Its architecture follows a layered design, ensuring separation of concerns and clear integration points:
+This design provides **clear separation of concerns**:  
+- **Users App** → manages authentication and user profiles.  
+- **Trip App** → manages routes, places, and cost estimation.  
+- **Reviews App** → manages reviews and ratings.  
+- **Core App** → provides shared utilities and usability features.  
+- **Adapters** → connect the system to external APIs.  
 
-Presentation Layer: Web UI and REST API handle user interaction and API requests.
+---
 
-Application Services: Core business logic modules (Akua is a web platform that provides personalized and optimized tourist experiences. Its architecture follows a layered design, ensuring separation of concerns and clear integration points:
+## 2. Modules and Responsibilities
 
-Presentation Layer: Web UI and REST API handle user interaction and API requests.
+### **Users App**
+- **Responsibilities**:  
+  - Handle user registration, login, authentication (FN01–FN03).  
+  - Manage user profiles, preferences, and visited places (FN14–FN20).  
+- **Interactions**: Requires persistence from PostgreSQL DB.  
 
-Application Services: Core business logic modules (Authentication, Profile, Route Planner, Search, Reviews, Cost Estimator).
+---
 
-Persistence Layer: Central PostgreSQL database storing users, routes, places, and reviews.
+### **Trip App**
+- **Responsibilities**:  
+  - Manage routes and associated places (FN04–FN05).  
+  - Provide AI-driven route generation, cost estimation, and visited places tracking (FN08–FN13).  
+- **Interactions**:  
+  - Requires persistence from DB.  
+  - Uses **AI Orchestrator → AI API** for recommendations and cost estimation.  
+  - Uses **Maps Adapter → Google Maps API** for distances, routing, and geolocation.  
 
-Integration Adapters: Components that encapsulate external service communication (AI Orchestrator, Maps Adapter).
+---
 
-External APIs: Third-party services providing AI recommendations and geolocation/routing.Authentication, Profile, Route Planner, Search, Reviews, Cost Estimator).
+### **Reviews App**
+- **Responsibilities**:  
+  - Manage user reviews and ratings (FN06, FN11, FN16).  
+  - Allow modification and real-time updates of ratings (FN18–FN19).  
+- **Interactions**: Requires persistence from DB.  
 
-Persistence Layer: Central PostgreSQL database storing users, routes, places, and reviews.
+---
 
-Integration Adapters: Components that encapsulate external service communication (AI Orchestrator, Maps Adapter).
+### **Core App**
+- **Responsibilities**:  
+  - Provides shared utilities, error handling, and consistency checks.  
+  - Supports usability requirements: interactive maps, error messages, responsive design, and visual consistency (US01–US05).  
+- **Interactions**: Requires persistence from DB.  
 
-External APIs: Third-party services providing AI recommendations and geolocation/routing.
+---
 
-This structure highlights integration aspects and ensures consistency with the data model (Users, Routes, Places, Reviews).
+### **PostgreSQL Database (<<database>>)**  
+- **Responsibilities**:  
+  - Centralized data persistence for all apps.  
+  - Enforces constraints: unique usernames, secure password hashing, route limits, daily backups.  
+- **Provides**: Persistence services to all apps.  
 
-### **Modules and Responsibilities**
+---
 
-Presentation Layer
+### **Integration Adapters**
+- **AI Orchestrator (<<adapter>>)**  
+  - Encapsulates communication with AI API.  
+  - Provides normalized AI suggestions and cost predictions.  
+- **Maps Adapter (<<adapter>>)**  
+  - Encapsulates Google Maps API interactions.  
+  - Provides map data, routes, and distance calculations.  
 
-Web UI (<<UI>>)
-Provides the user-facing interface (browser-based). Collects input (location, dates, budget, preferences) and displays routes, maps, reviews, and cost estimates.
-Depends on: REST Services.
+---
 
-REST API (<<framework>>)
-Django-based API gateway. Validates requests, manages sessions, and delegates calls to services.
-Provides: REST Services to Web UI.
-Depends on: Application Services.
+### **External APIs**
+- **AI API (<<external>>)** → Personalized suggestions and cost estimation.  
+- **Google Maps API (<<external>>)** → Geolocation, routes, distances, places.  
 
-Application Services
+---
 
-Authentication
-Manages user login, logout, registration, and session handling.
-Depends on: Persistence.
+## 3. Alignment with ERD
+- **Users →** Users App.  
+- **Routes & Routes_Places →** Trip App.  
+- **Places →** Trip App.  
+- **Reviews →** Reviews App.  
+- **Database →** PostgreSQL DB.  
 
-Profile & Preferences
-Stores and manages user profiles, visited places, and travel preferences.
-Depends on: Persistence.
+---
 
-Route Planner
-Generates and manages tourist routes. Balances time, distance, budget, and preferences.
-Depends on: Persistence, AI Suggestion, Maps Data.
-
-Search Service
-Retrieves and filters places (events, restaurants, hotels) by location, type, price, and ratings.
-Depends on: Persistence, Maps Data.
-
-Reviews Service
-Manages user reviews and ratings for places. Allows CRUD operations and aggregates scores.
-Depends on: Persistence.
-
-Cost Estimator
-Provides cost calculations for routes and activities based on stored data and AI predictions.
-Depends on: Persistence, AI Suggestion.
-
-Persistence Layer
-
-PostgreSQL DB (<<database>>)
-Stores and secures all entities: Users, Routes, Routes_Places (links), Places, Reviews.
-Provides: Persistence interface to services.
-Constraints: unique usernames, hashed passwords, max 10 routes per user, daily backups.
-
-Integration Adapters
-
-AI Orchestrator (<<adapter>>)
-Encapsulates communication with the AI Recommendation API. Formats requests, enforces limits, and normalizes outputs.
-Provides: AI Suggestion.
-Depends on: AI API.
-
-Maps Adapter (<<adapter>>)
-Encapsulates Google Maps services (geocoding, distances, routes, nearby places). Handles quotas, retries, and caching.
-Provides: Maps Data.
-Depends on: Google Maps API.
-
-External APIs
-
-AI API (<<external>>)
-Provides intelligent recommendations and cost estimation hints.
-Provides: AI Recommendation to AI Orchestrator.
-
-Google Maps API (<<external>>)
-Provides accurate maps, distances, and geolocation data.
-Provides: Maps Services to Maps Adapter.
-
-### **Alignment with ERD**
-
-Users → Authentication, Profile & Preferences.
-
-Routes & Routes_Places → Route Planner.
-
-Places → Search Service & Cost Estimator.
-
-Reviews → Reviews Service.
-
-Database → Central PostgreSQL component storing all entities.
-
-### **Consistency with Requirements**
-
-Functional Requirements (FN01–FN20) covered by services.
-
-Database Requirements (DB01–DB05) enforced by DB and Persistence.
-
-Usability (US01–US05) supported via Web UI + REST API integration with Maps.
+## 4. Consistency with Requirements
+- **Functional Requirements (FN01–FN20)** are distributed among the apps.  
+- **Database Requirements (DB01–DB05)** are handled by PostgreSQL DB.  
+- **Usability Requirements (US01–US05)** are addressed by Core App and Web UI.  
 
 ---
 
