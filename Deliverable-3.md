@@ -1,4 +1,4 @@
-#1. Architecture & Data
+# 1. Architecture & Data
 
 ## Deployment Diagram
 
@@ -8,7 +8,7 @@
 
 
 
-#2. Corporative Image
+# 2. Corporative Image
 
 
 
@@ -21,10 +21,10 @@
 
 ## Screenshots
 
-#3. Repository
+# 3. Repository
 
 
-#4. Video
+# 4. Video
 
 
-#5. Project Management
+# 5. Project Management
