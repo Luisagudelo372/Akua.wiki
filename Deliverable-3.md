@@ -7,7 +7,7 @@
 
 
 ## Component Diagram
-![Image](https://github.com/user-attachments/assets/a67aed10-30ef-4e34-8f1e-d67e4e84cd72)
+![Image](https://github.com/DorianAlejandroGuisaoO/Taller3_P1_IA/blob/b9694e15f06b7901e335622fc7b72168284b6ad1/DIAGRAMA%20COMPONENTES.jpg)
 ## Data Model
 
 ![Image](https://github.com/DorianAlejandroGuisaoO/Taller3_P1_IA/blob/a270bcd2b74bd4c527ff7fb52c1c3b8e5878a9cb/Diagrama%20Datos%20Akua.drawio.png)
