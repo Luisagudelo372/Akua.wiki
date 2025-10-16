@@ -347,11 +347,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. Planned the database integration
 
-2.
+2. Research the route generation API
 
-3.
+3. No.
 
 * Julián Lara Aristizábal
 
@@ -383,11 +383,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. Selected the API for route generation
 
-2.
+2. Worked on the implementation of the database
 
-3.
+3. No
 
 * Julián Lara Aristizábal
 
@@ -419,11 +419,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. Advanced the implementation of the database
 
-2.
+2. Continue working on the database
 
-3.
+3. No
 
 * Julián Lara Aristizábal
 
@@ -456,11 +456,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Luis Alfonso Agudelo Ramirez
 
-1. 
+1. Finished the implementation of the database
 
-2.
+2. Complete the final adjustments for the delivery
 
-3.
+3. No
 
 * Julián Lara Aristizábal
 
