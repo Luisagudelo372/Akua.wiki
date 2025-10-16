@@ -2,6 +2,13 @@
 
 ## Deployment Diagram
 
+
+
+
+## Component Diagram
+
+## Data Model
+
 ![Image](https://github.com/DorianAlejandroGuisaoO/Taller3_P1_IA/blob/a270bcd2b74bd4c527ff7fb52c1c3b8e5878a9cb/Diagrama%20Datos%20Akua.drawio.png)
 
 Following the recommendations, we applied the following changes to the Akua data model:
@@ -12,28 +19,26 @@ Following the recommendations, we applied the following changes to the Akua data
 * timestamps
 
 
-## Component Diagram
-
-## Data Model
-
-
-
-
 # 2. Corporative Image
 
 ## Logo
 
 ## Slogan
 
+Akua: your journey, your route, your way.
 
 ## Color Palette
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller3_P1_IA/blob/1eb17003aa8ee199224e206516b511fcf865ebd9/PALETACOLORES%20AKUA.jpg)
 
 ## Screenshots
 
 # 3. Repository
 
+https://github.com/Luisagudelo372/Akua
 
 # 4. Video
 
-
 # 5. Project Management
+
+https://github.com/users/Luisagudelo372/projects/2
