@@ -1,6 +1,7 @@
 # 1. Architecture & Data
 
 ## Deployment Diagram
+![Image](https://github.com/user-attachments/assets/f196171a-6d8b-4e31-a852-392f185b5a83)
 
 
 
@@ -23,7 +24,7 @@ Following the recommendations, we applied the following changes to the Akua data
 
 ## Logo
 
-<img width="500" height="600" alt="LogoAkua" src="https://github.com/user-attachments/assets/ebdf78f8-e712-478a-a041-52665e273e1b" />
+<img width="1080" height="1350" alt="LogoAkua" src="https://github.com/user-attachments/assets/ebdf78f8-e712-478a-a041-52665e273e1b" />
 
 ## Slogan
 
