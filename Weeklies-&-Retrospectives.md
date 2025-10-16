@@ -339,11 +339,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1.Started Planning out the users view
 
-2.
+2.Implement logic behind users
 
-3.
+3.No
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -355,11 +355,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1.Discussed plans for the users view
 
-2.
+2.Implement front end for the users view
 
-3.
+3.No
 
 * Ginna Alejandra Valencia Macuace
 
@@ -375,11 +375,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1.Finished the logic behind users page
 
-2.
+2.Work on the AI implementation 
 
-3.
+3.No
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -391,11 +391,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1.Finished the front end for the users page
 
-2.
+2.Create the Places View
 
-3.
+3.No
 
 * Ginna Alejandra Valencia Macuace
 
@@ -411,11 +411,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1.Create the model for the places view
 
-2.
+2.Work on the reviews view
 
-3.
+3.No
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -427,11 +427,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1.Created and Finished the places view
 
-2.
+2.Implement the logic behind the reviews (add)
 
-3.
+3.No
 
 * Ginna Alejandra Valencia Macuace
 
@@ -448,11 +448,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1.Finished the Reviews View
 
-2.
+2.Fix the image visualization 
 
-3.
+3.No
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -464,11 +464,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Julián Lara Aristizábal
 
-1. 
+1.Finished the Reviews System
 
-2.
+2.Connect a place's score with the average score of the reviews for said place
 
-3.
+3.No
 
 * Ginna Alejandra Valencia Macuace
 
@@ -483,10 +483,13 @@ First, define which questions we are going to answer in each weeklie:
 ### Retrospective
 
 1. What should we keep doing?
+- We should keep dividing the workload according to our specific individual skills
 
 2. What should we start doing?
-
+- Start making quality of life changes to make it better for the user
+ 
 3. What should we avoid doing?
+- Not Communicating as a team to ensure we do the best job possible 
 
 ---
 
