@@ -36,6 +36,38 @@ Akua: your journey, your route, your way.
 
 ## Screenshots
 
+1. AI Trip Planner
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/ia_trips.png)
+
+2. Navbar
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/NavBar.png)
+
+3. Profile
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/profile.png)
+
+4. Places
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/places.png)
+
+5. Places Details
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/place_details.png)
+
+6. Reviews
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/reviews.png)
+
+7. Write a Review
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/write_review.png)
+
+8. Footer
+
+![image](https://github.com/DorianAlejandroGuisaoO/Taller2_P1/blob/8e7146c33d612cf50bf94e30a71e08e8fa1a9a8d/footer.png)
+
 # 3. Repository
 
 https://github.com/Luisagudelo372/Akua
