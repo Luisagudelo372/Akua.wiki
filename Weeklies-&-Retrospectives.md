@@ -363,11 +363,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. Started Planning out the users view with Dorian
 
-2.
+2. Implement logic behind users
 
-3.
+3. No.
 
 
 ---
@@ -399,11 +399,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. Began the implementation of the AI trip planner
 
-2.
+2. Continue with the AI trip planner
 
-3.
+3. No
 
 
 ---
@@ -435,11 +435,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. Made the recommended changes in the data model and advanced the implementation of the database
 
-2.
+2. Work in the database
 
-3.
+3. Change the logic of the data model.
 
 
 
@@ -472,11 +472,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. Finished the implementation of the database with Luis and the AI trip planner. 
 
-2.
+2. Finished the implementation of the database and the AI route planner. 
 
-3.
+3. The AI was not generating anything, but it was because we did not hace tokens. 
 
 
 
