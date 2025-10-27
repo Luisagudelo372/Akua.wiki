@@ -499,11 +499,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I made some changes in the .html templates
 
-2.
+2. I'll finish the frontend of the page if possible
 
-3.
+3. No
 
 * Luis Alfonso Agudelo Ramirez
 
@@ -535,11 +535,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Dorian Alejandro Guisao Ospina
 
-1. 
+1. I worked in the implementation of the frontend.
 
-2.
+2. I'll continue working in the frontend, specifically in the home page.
 
-3.
+3. No.
 
 * Luis Alfonso Agudelo Ramirez
 
