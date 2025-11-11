@@ -523,11 +523,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I was learning about AI implementations
 
-2.
+2. I start to edit the AI implementation
 
-3.
+3. No
 
 
 ---
@@ -559,11 +559,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I started the AI implementations
 
-2.
+2. I try to solve some issues with the AI implementation
 
-3.
+3. No
 
 
 ---
@@ -595,11 +595,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I had some issue with the AI implementation
 
-2.
+2. I working in the prompt to get a route from the AI
 
-3.
+3. No
 
 
 ---
@@ -631,11 +631,11 @@ First, define which questions we are going to answer in each weeklie:
 
 * Ginna Alejandra Valencia Macuace
 
-1. 
+1. I was working in the prompt for the AI
 
-2.
+2. I finished the AI implementation
 
-3.
+3. No
 
 
 ### Retrospective
