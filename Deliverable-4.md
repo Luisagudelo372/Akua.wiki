@@ -69,3 +69,25 @@
 
 
 **Project Repository:** [https://github.com/Luisagudelo372/Akua](https://github.com/Luisagudelo372/Akua)
+
+# 5. Video
+
+
+
+# 6. Project Management
+
+## 6.1. Backlog
+
+
+---
+## 6.2. Weekly Meetings
+
+---
+
+## 6.3. Retrospective
+
+
+
+--- 
+
+# 7. Sprint Review
