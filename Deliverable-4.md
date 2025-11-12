@@ -53,3 +53,14 @@
 
 
 ---
+# 3. Usability analysis
+
+[Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.]
+
+| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
+|------------------------|-----------------------------|----------------------------------------|
+|                        |                             |                                        |
+|                        |                             |                                        |
+|                        |                             |                                        |
+|                        |                             |                                        |
+|                        |                             |                                        |
