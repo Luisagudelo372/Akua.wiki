@@ -77,7 +77,7 @@
 # 6. Project Management
 
 ## 6.1. Backlog
-
+**Backlog link:** [https://github.com/users/Luisagudelo372/projects/2](https://github.com/users/Luisagudelo372/projects/2)
 
 ---
 ## 6.2. Weekly Meetings
