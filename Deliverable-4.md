@@ -1,6 +1,5 @@
 # 1. Project Requirements
 
-
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |-------------------------|--------------------------|----------------------|---------|
 | **FN01** | If the user is not registered, THEN the system must allow new users to register. |  |  |
@@ -33,3 +32,24 @@
 | **DB03** | Users will be able to access their saved routes, as they can consult them at any time. |  |  |
 | **DB04** | Passwords stored in the database must be encrypted using encryption algorithms to protect confidential user information. |  |  |
 | **DB05** | The database must be backed up every 24 hours to prevent data loss in the event of a system failure. |  |  |
+
+
+---
+
+# 2. System Design
+
+## 2.1. Deployment View
+
+
+
+---
+
+## 2.2. Implementation View
+
+---
+
+## 2.3. Data Model
+
+
+
+---
