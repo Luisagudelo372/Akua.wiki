@@ -1,9 +1,5 @@
 # 1. Project Requirements
 
-[List all functional requirements from Deliverable 1 and indicate which were developed and which were not.  
-If new requirements were defined in the project's development, add them to this table as well.  
-The requirements must be written in the correct format.  
-If a requirement was developed, indicate the sprint in which it was implemented.]
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |-------------------------|--------------------------|----------------------|---------|
