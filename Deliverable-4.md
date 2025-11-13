@@ -40,6 +40,7 @@
 
 ## 2.1. Deployment View
 
+![Image](https://github.com/user-attachments/assets/f196171a-6d8b-4e31-a852-392f185b5a83)
 
 
 ---
@@ -50,6 +51,7 @@
 
 ## 2.3. Data Model
 
+![Image](https://github.com/DorianAlejandroGuisaoO/Taller3_P1_IA/blob/a270bcd2b74bd4c527ff7fb52c1c3b8e5878a9cb/Diagrama%20Datos%20Akua.drawio.png)
 
 
 ---
