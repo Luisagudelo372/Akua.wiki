@@ -47,6 +47,9 @@
 
 ## 2.2. Implementation View
 
+![Image](https://github.com/DorianAlejandroGuisaoO/Taller3_P1_IA/blob/b9694e15f06b7901e335622fc7b72168284b6ad1/DIAGRAMA%20COMPONENTES.jpg)
+
+
 ---
 
 ## 2.3. Data Model
