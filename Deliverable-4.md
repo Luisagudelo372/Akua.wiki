@@ -53,15 +53,16 @@
 
 
 ---
-# 3. Usability analysis
-[Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.]
+# 3. Usability analysis [Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.]
 
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |------------------------|-----------------------------|----------------------------------------|
-| When writing a review, users have to type too much text. It would be better to have predefined filter options or rating categories instead of just a text box. | Implement a structured review system with rating categories (cleanliness, service, value for money, etc.) and predefined tags or filters that users can select. Add optional text field for additional comments. | Yes |
-| Users found it confusing to navigate between their saved routes and their visited places list. The menu structure isn't intuitive. | Reorganize the user dashboard with clear sections and visual icons. Create a unified "My Trips" section with tabs for "Planned Routes" and "Visited Places". | Yes |
-| 
-| Some users struggled to understand the AI route planner feature and didn't know what information to provide to get good recommendations. | Add a guided wizard or step-by-step form for the AI planner with clear prompts and examples. Include "Quick Plan" templates for common trip types (weekend getaway, family vacation, etc.). | Yes |
+| Cuando los usuarios escriben una reseña, tienen que escribir mucho texto. Sería mejor tener opciones de filtros predefinidos o categorías de calificación en vez de solo una caja de texto. | Meter un sistema de reseñas más organizado con categorías para calificar (limpieza, servicio, relación calidad-precio, etc.) y etiquetas predefinidas que los usuarios puedan seleccionar. Dejar un campo opcional para que agreguen comentarios extra si quieren. | Yes |
+| Los usuarios se confundían al navegar entre sus rutas guardadas y sus lugares visitados. El menú no es muy intuitivo. | Reorganizar el dashboard del usuario con secciones claras y con íconos visuales. Hacer una sección unificada "Mis Viajes" con pestañas para "Rutas Planeadas" y "Lugares Visitados". | Yes |
+| Algunos usuarios no entendían bien cómo usar el planificador de rutas con IA y no sabían qué información meter para que les diera buenas recomendaciones. | Poner un wizard o formulario paso a paso para el planificador con instrucciones claras y ejemplos. Agregar templates de "Plan Rápido" para tipos comunes de viajes (escapada de fin de semana, viaje familiar, etc.). | Yes |
+| Los usuarios dijeron que cuando ven los detalles de una ruta generada, a veces el formato no se ve igual dependiendo de cuántos días sea el viaje. Las rutas de 2 o 3 días no se veían tan organizadas como las de 1 día. | Estandarizar el formato de visualización de las rutas para que todas se vean igual sin importar la cantidad de días. Aplicar el mismo estilo visual (títulos, colores, espaciados) para cualquier ruta que genere la IA. | Yes |
+| Cuando intentan pasar información del Home a la página de planear viaje, algunos usuarios no se daban cuenta de que la información que pusieron en "Where" se guardaba automáticamente. No había feedback visual. | Agregar una confirmación visual cuando se pasa la información entre páginas. Mostrar un mensaje tipo "Destino: [ciudad] guardado ✓" o resaltar el campo que ya se llenó automáticamente con un color diferente. | Yes |
+| Los usuarios que crean una reseña querían ver inmediatamente cómo su calificación afectó el rating general del lugar, pero solo aparecía un mensaje genérico de "reseña publicada". | Mostrar el rating anterior y el nuevo rating del lugar en el mensaje de confirmación cuando se publica una reseña. Algo como "Rating actualizado: 4.5 → 4.7 ⭐". Esto ya lo implementamos en el código. | Yes |
 
 # 4. Repository
 
