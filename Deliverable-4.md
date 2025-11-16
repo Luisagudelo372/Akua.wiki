@@ -54,16 +54,15 @@
 
 ---
 # 3. Usability analysis
-
 [Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.]
 
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |------------------------|-----------------------------|----------------------------------------|
-|                        |                             |                                        |
-|                        |                             |                                        |
-|                        |                             |                                        |
-|                        |                             |                                        |
-|                        |                             |                                        |
+| When writing a review, users have to type too much text. It would be better to have predefined filter options or rating categories instead of just a text box. | Implement a structured review system with rating categories (cleanliness, service, value for money, etc.) and predefined tags or filters that users can select. Add optional text field for additional comments. | Yes |
+| The search functionality requires users to manually enter many criteria. It's time-consuming and some users aren't sure what to type. | Add quick filter buttons and dropdown menus for common search criteria (budget ranges, activity types, distance). Include popular presets like "Family-friendly" or "Budget travel". | Yes |
+| Users found it confusing to navigate between their saved routes and their visited places list. The menu structure isn't intuitive. | Reorganize the user dashboard with clear sections and visual icons. Create a unified "My Trips" section with tabs for "Planned Routes" and "Visited Places". | Yes |
+| The map interface doesn't show enough information at a glance. Users have to click on each marker to see basic details like price or rating. | Display tooltip previews when hovering over map markers showing key information (name, rating, estimated price). Add color-coded markers based on category or price range. | No |
+| Some users struggled to understand the AI route planner feature and didn't know what information to provide to get good recommendations. | Add a guided wizard or step-by-step form for the AI planner with clear prompts and examples. Include "Quick Plan" templates for common trip types (weekend getaway, family vacation, etc.). | Yes |
 
 # 4. Repository
 
