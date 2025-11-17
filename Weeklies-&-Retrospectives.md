@@ -570,10 +570,17 @@ First, define which questions we are going to answer in each weeklie:
 ### Retrospective
 
 1. What should we keep doing?
-
+- Keep dividing tasks according to individual strengths (frontend, backend, AI, database)
+- Continue completing assigned features and supporting teammates when needed
+- Maintain consistent communication and weekly updates
 2. What should we start doing?
-
+- Start conducting more thorough testing before final delivery to catch bugs early
+- Begin documenting code and features better for future maintenance
+- Start planning for scalability and performance optimization in future sprints
 3. What should we avoid doing?
+- Avoid leaving implementation details until the last moment
+- Don't work in isolation - ensure better integration testing between different components
+- Avoid assuming features work without proper testing across the entire application
 ---
 
 
