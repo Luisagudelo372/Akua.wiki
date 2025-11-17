@@ -518,7 +518,7 @@ First, define which questions we are going to answer in each weeklie:
 2. I'll continue working in the frontend, specifically in the home page.
 3. No.
 * Luis Alfonso Agudelo Ramirez
-1. I made the login work, saving users and passwords (encrypted if possible) so they can be used to log in
+1. I made the login work, saving users and passwords (encrypted) so they can be used to log in
 2. I'll work on the dashboard to show information about active routes and visited places
 3. No
 * Julián Lara Aristizábal
