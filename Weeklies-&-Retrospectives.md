@@ -494,147 +494,76 @@ First, define which questions we are going to answer in each weeklie:
 ---
 
 ## Sprint 4
-
 ### Weeklie 1
-
 * Dorian Alejandro Guisao Ospina
-
 1. I made some changes in the .html templates
-
 2. I'll finish the frontend of the page if possible
-
 3. No
-
 * Luis Alfonso Agudelo Ramirez
-
-1. 
-
-2.
-
-3.
-
-* Julián Lara Aristizábal
-
-1. 
-
-2.
-
-3.
-
-* Ginna Alejandra Valencia Macuace
-
-1. I was learning about AI implementations
-
-2. I start to edit the AI implementation
-
+1. I updated the Wiki to include deliverable 4
+2. I'll continue working on backend functionalities
 3. No
-
-
+* Julián Lara Aristizábal
+1. I completed the public profile feature
+2. I'll work on allowing users to view other people's profiles from their reviews
+3. No
+* Ginna Alejandra Valencia Macuace
+1. I was learning about AI implementations
+2. I start to edit the AI implementation
+3. No
 ---
 ### Weeklie 2
-
 * Dorian Alejandro Guisao Ospina
-
 1. I worked in the implementation of the frontend.
-
 2. I'll continue working in the frontend, specifically in the home page.
-
 3. No.
-
 * Luis Alfonso Agudelo Ramirez
-
-1. 
-
-2.
-
-3.
-
-* Julián Lara Aristizábal
-
-1. 
-
-2.
-
-3.
-
-* Ginna Alejandra Valencia Macuace
-
-1. I started the AI implementations
-
-2. I try to solve some issues with the AI implementation
-
+1. I made the login work, saving users and passwords (encrypted if possible) so they can be used to log in
+2. I'll work on the dashboard to show information about active routes and visited places
 3. No
-
-
+* Julián Lara Aristizábal
+1. I completed the feature to view other people's profiles from their reviews
+2. I'll work on implementing place filtering functionality
+3. No
+* Ginna Alejandra Valencia Macuace
+1. I started the AI implementations
+2. I try to solve some issues with the AI implementation
+3. No
 ---
 ### Weeklie 3
-
 * Dorian Alejandro Guisao Ospina
-
-1. 
-
-2.
-
-3.
-
-* Luis Alfonso Agudelo Ramirez
-
-1. 
-
-2.
-
-3.
-
-* Julián Lara Aristizábal
-
-1. 
-
-2.
-
-3.
-
-* Ginna Alejandra Valencia Macuace
-
-1. I had some issue with the AI implementation
-
-2. I working in the prompt to get a route from the AI
-
+1. I finished the home page
+2. I'll help Luis populate the database
 3. No
-
-
+* Luis Alfonso Agudelo Ramirez
+1. I made the dashboard show information about active routes and visited places
+2. I'll work on populating our database with places, descriptions and their photos
+3. No
+* Julián Lara Aristizábal
+1. I completed the place filtering feature
+2. I'll work on showing profile pictures in reviews
+3. No
+* Ginna Alejandra Valencia Macuace
+1. I had some issue with the AI implementation
+2. I working in the prompt to get a route from the AI
+3. No
 ---
 ### Weeklie 4
-
 * Dorian Alejandro Guisao Ospina
-
-1. 
-
-2.
-
-3.
-
+1. I helped Luis populate the database
+2. I'll work on final frontend adjustments
+3. No
 * Luis Alfonso Agudelo Ramirez
-
-1. 
-
-2.
-
-3.
-
+1. I populated our database with places, descriptions and their photos
+2. I'll work on final testing and bug fixes
+3. No
 * Julián Lara Aristizábal
-
-1. 
-
-2.
-
-3.
-
+1. I completed the feature to show profile pictures in reviews and the ability to edit and delete reviews
+2. I'll work on final testing and improvements
+3. No
 * Ginna Alejandra Valencia Macuace
-
 1. I was working in the prompt for the AI
-
 2. I finished the AI implementation
-
 3. No
 
 
