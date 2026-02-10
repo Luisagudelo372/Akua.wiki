@@ -38,9 +38,6 @@ El sistema **Porvoz** se compone de los siguientes componentes principales:
 
 ---
 
-<img src="https://github.com/user-attachments/assets/310ec7c2-cf42-475f-bac2-b843c5327136"
-     width="900"
-     alt="Diagrama de componente">
 
 <img src="https://github.com/user-attachments/assets/78f8f8a6-5eeb-4183-bbfd-3b01bb0b79ca"
      width="900">
