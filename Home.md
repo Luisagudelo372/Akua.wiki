@@ -21,7 +21,7 @@ El sistema **Porvoz** se compone de los siguientes componentes principales:
   **Tecnologías:** HTML, CSS y JavaScript.
 
 - **Backend / API:**  
-  Componente responsable de la lógica de negocio, autenticación de usuarios, gestión de pacientes, medicamentos, recordatorios y el registro de llamadas. Expone los servicios necesarios para la comunicación con el frontend.  
+  Componente responsable de la lógica de negocio, autenticación de usuarios, gestión de pacientes, medicamentos, recordatorios y el registro de llamadas.
   **Tecnologías:** Django (framework backend en Python).
 
 - **Base de Datos:**  
@@ -30,6 +30,6 @@ El sistema **Porvoz** se compone de los siguientes componentes principales:
 
 - **Servicio de Llamadas Automatizadas con IA:**  
   Componente encargado de generar llamadas automatizadas o simulaciones de recordatorios mediante mensajes de voz generados con inteligencia artificial. Para el MVP se utilizarán servicios de voz gratuitos o de prueba, priorizando soluciones open source o planes sin costo, con el fin de reducir gastos y validar la idea sin inversiones comerciales.  
-  **Tecnologías:** Servicios de generación de voz con IA gratuitos (Text-to-Speech) y simulación de llamadas.
+  **Tecnologías:** Servicios de generación de voz con IA gratuitos.
 
 ---
