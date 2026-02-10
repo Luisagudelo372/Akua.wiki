@@ -37,3 +37,10 @@ El sistema **Porvoz** se compone de los siguientes componentes principales:
   **Tecnologías:** Servicios de generación de voz con IA gratuitos.
 
 ---
+
+<img src="https://github.com/user-attachments/assets/310ec7c2-cf42-475f-bac2-b843c5327136"
+     width="900"
+     alt="Diagrama de componente">
+
+
+
