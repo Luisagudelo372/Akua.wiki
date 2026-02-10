@@ -22,6 +22,7 @@ El sistema **Porvoz** se compone de los siguientes componentes principales:
 
 - **Backend / API:**  
   Componente responsable de la lógica de negocio, autenticación de usuarios, gestión de pacientes, medicamentos, recordatorios y el registro de llamadas.
+  
   **Tecnologías:** Django (framework backend en Python).
 
 - **Base de Datos:**  
