@@ -17,7 +17,8 @@ Developed by: Dorian Alejandro Guisao Ospina, Luis Alfonso Agudelo Ramirez, Juli
 El sistema **Porvoz** se compone de los siguientes componentes principales:
 
 - **Frontend Web:**  
-  Interfaz de usuario accesible desde navegador web, encargada de la interacción con el cuidador para la gestión de pacientes, medicamentos y recordatorios.  
+  Interfaz de usuario accesible desde navegador web, encargada de la interacción con el cuidador para la gestión de pacientes, medicamentos y recordatorios. 
+ 
   **Tecnologías:** HTML, CSS y JavaScript.
 
 - **Backend / API:**  
@@ -26,11 +27,13 @@ El sistema **Porvoz** se compone de los siguientes componentes principales:
   **Tecnologías:** Django (framework backend en Python).
 
 - **Base de Datos:**  
-  Sistema de almacenamiento persistente que guarda la información de usuarios, pacientes, medicamentos, recordatorios y el historial de llamadas realizadas por el sistema.  
+  Sistema de almacenamiento persistente que guarda la información de usuarios, pacientes, medicamentos, recordatorios y el historial de llamadas realizadas por el sistema. 
+ 
   **Tecnologías:** MySQL.
 
 - **Servicio de Llamadas Automatizadas con IA:**  
   Componente encargado de generar llamadas automatizadas o simulaciones de recordatorios mediante mensajes de voz generados con inteligencia artificial. Para el MVP se utilizarán servicios de voz gratuitos o de prueba, priorizando soluciones open source o planes sin costo, con el fin de reducir gastos y validar la idea sin inversiones comerciales.  
+
   **Tecnologías:** Servicios de generación de voz con IA gratuitos.
 
 ---
