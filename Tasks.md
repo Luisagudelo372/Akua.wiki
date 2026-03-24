@@ -58,11 +58,14 @@ With Akua, exploring a city becomes effortless, personal, and unforgettable.
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-22-01 | Formulario de cambio de contraseña visible | cumple | _(imagen)_ |
-| CP-22-02 | Contraseña actual incorrecta muestra error | cumple | _(imagen)_ |
-| CP-22-03 | Cambio exitoso redirige al login | cumple | _(imagen)_ |
+| CP-22-01 | Formulario de cambio de contraseña visible | cumple | ![formulario](https://github.com/user-attachments/assets/f539eb64-fa81-4e93-8101-bd8f33be6bd9)|
+| CP-22-02 | Contraseña actual incorrecta muestra error | cumple | 
+![contra_incorrecta](https://github.com/user-attachments/assets/e1404ad3-5d06-4cd3-a20b-96eb45730360)|
+| CP-22-03 | Cambio exitoso redirige al login | cumple | ![contra_actualizada](https://github.com/user-attachments/assets/5640b918-9851-4537-a8ba-761368fdd7e7)|
 
 ---
+
+
 
 ### HU-23 – Listar y filtrar notificaciones
 
@@ -75,16 +78,12 @@ With Akua, exploring a city becomes effortless, personal, and unforgettable.
 
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
-| CP-23-01 | Listado ordenado por fecha más reciente | cumple | _(imagen)_ |
-| CP-23-02 | Filtrar por tipo o paciente funciona correctamente | cumple | _(imagen)_ |
-| CP-23-03 | Filtro "solo no leídas" muestra solo pendientes | cumple | _(imagen)_ |
+| CP-23-01 | Listado ordenado por fecha más reciente | cumple | ![notificaciones](https://github.com/user-attachments/assets/09db739f-80bf-4f3d-ad73-14727cd4ec6f)|
+| CP-23-02 | Filtrar por tipo o paciente funciona correctamente | cumple | ![filtro](https://github.com/user-attachments/assets/65b191e5-5e56-409e-adf4-3689e4cb3ad8)
+|
+| CP-23-03 | Filtro "solo no leídas" muestra solo pendientes | cumple | ![no_leidas](https://github.com/user-attachments/assets/82c09cbf-9118-446c-b749-2c2532199fb6)|
 
 ---
-
-
-
-
-
 
 
 
