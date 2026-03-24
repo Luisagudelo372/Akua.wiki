@@ -39,11 +39,13 @@ With Akua, exploring a city becomes effortless, personal, and unforgettable.
 | CP | Descripción | Estado | Evidencia |
 |----|-------------|:------:|-----------|
 | CP-21-01 | Registro exitoso con datos válidos | cumple | ![Image](https://github.com/user-attachments/assets/831a0496-1c62-43ae-881f-a82912b401f4) |
-| CP-21-02 | Registro con correo inválido muestra error | cumple | _(imagen)_ |
-| CP-21-03 | Registro con campos vacíos muestra validaciones | cumple | _(imagen)_ |
-| CP-21-04 | Login exitoso posterior al registro | cumple | _(imagen)_ |
+| CP-21-02 | Registro con correo inválido muestra error | cumple|![correo_error](https://github.com/user-attachments/assets/82d08dbb-8910-4a04-ba0b-e9983e8ce0bd) |
+| CP-21-03 | Registro con campos vacíos muestra validaciones | cumple | ![campos_vacios](https://github.com/user-attachments/assets/69393025-0be7-4988-a634-ed45e1c84d02)|
+| CP-21-04 | Login exitoso posterior al registro | cumple | ![login](https://github.com/user-attachments/assets/3d9ef760-f935-4001-bf07-c204c0e8c1ae)|
+
 
 ---
+
 
 ### HU-22 – Cambiar contraseña
 
