@@ -23,3 +23,87 @@ With Akua, exploring a city becomes effortless, personal, and unforgettable.
 ---
 
 
+
+
+
+
+### HU-21 – Página para crear cuenta funcional
+
+*Como usuario nuevo, quiero una página de registro para crear mi cuenta en el sistema.*
+
+**Criterios de aceptación:**
+- Dado que un nuevo usuario accede al registro, cuando completa todos los datos requeridos con formato válido, entonces la cuenta se crea exitosamente.
+- Dado que el usuario ingresa datos inválidos o incompletos, cuando intenta registrarse, entonces el sistema muestra mensajes de validación.
+- Dado que la cuenta fue creada, cuando el usuario intenta iniciar sesión, entonces puede acceder con las credenciales registradas.
+
+| CP | Descripción | Estado | Evidencia |
+|----|-------------|:------:|-----------|
+| CP-21-01 | Registro exitoso con datos válidos | cumple | ![Image](https://github.com/user-attachments/assets/831a0496-1c62-43ae-881f-a82912b401f4) |
+| CP-21-02 | Registro con correo inválido muestra error | cumple | _(imagen)_ |
+| CP-21-03 | Registro con campos vacíos muestra validaciones | cumple | _(imagen)_ |
+| CP-21-04 | Login exitoso posterior al registro | cumple | _(imagen)_ |
+
+---
+
+### HU-22 – Cambiar contraseña
+
+*Como usuario, quiero cambiar mi contraseña para mantener mi cuenta segura.*
+
+**Criterios de aceptación:**
+- Dado que el usuario está autenticado, cuando accede a cambiar contraseña, entonces puede ingresar su contraseña actual y una nueva.
+- Dado que el usuario ingresa una contraseña actual incorrecta, cuando intenta cambiar, entonces el sistema muestra un error de validación.
+- Dado que el usuario valida correctamente, cuando guarda la nueva contraseña, entonces se actualiza y es redirigido al login.
+
+| CP | Descripción | Estado | Evidencia |
+|----|-------------|:------:|-----------|
+| CP-22-01 | Formulario de cambio de contraseña visible | cumple | _(imagen)_ |
+| CP-22-02 | Contraseña actual incorrecta muestra error | cumple | _(imagen)_ |
+| CP-22-03 | Cambio exitoso redirige al login | cumple | _(imagen)_ |
+
+---
+
+### HU-23 – Listar y filtrar notificaciones
+
+*Como usuario, quiero ver y filtrar mis notificaciones para encontrar fácilmente las que me interesan.*
+
+**Criterios de aceptación:**
+- Dado que el usuario está autenticado, cuando accede a notificaciones, entonces ve una lista ordenada por más reciente.
+- Dado que existen notificaciones, cuando aplica filtros (tipo, paciente, búsqueda), entonces la lista se actualiza solo con lo filtrado.
+- Dado que existen notificaciones no leídas, cuando activa el filtro "solo no leídas", entonces solo se muestran las pendientes.
+
+| CP | Descripción | Estado | Evidencia |
+|----|-------------|:------:|-----------|
+| CP-23-01 | Listado ordenado por fecha más reciente | cumple | _(imagen)_ |
+| CP-23-02 | Filtrar por tipo o paciente funciona correctamente | cumple | _(imagen)_ |
+| CP-23-03 | Filtro "solo no leídas" muestra solo pendientes | cumple | _(imagen)_ |
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
